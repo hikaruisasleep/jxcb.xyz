@@ -3,6 +3,7 @@
 - **Language**: TypeScript
 - **Package Manager**: npm
 - **Add-ons**: prettier, vitest, tailwindcss, enhanced-img, sveltekit-adapter, mdsvex, ai-tools
+- **System Map**: [map/AGENTS.md](map/AGENTS.md) — walkable graph of routes, content, UI, tooling, and change-impact index
 
 ---
 
